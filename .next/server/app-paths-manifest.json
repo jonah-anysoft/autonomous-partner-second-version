@@ -1,7 +1,0 @@
-{
-  "/page": "app/page.js",
-  "/partners/page": "app/partners/page.js",
-  "/analytics/page": "app/analytics/page.js",
-  "/portal/page": "app/portal/page.js",
-  "/enablement/page": "app/enablement/page.js"
-}
