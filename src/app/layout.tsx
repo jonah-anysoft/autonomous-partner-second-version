@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A modern Next.js template with TypeScript, Tailwind CSS, and Shadcn UI components.",
+  title: "ChannelForce AI - Autonomous Partner Revenue Platform",
+  description: "Transform channel sales from reactive chaos to proactive revenue acceleration with AI-orchestrated workflows.",
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico"
